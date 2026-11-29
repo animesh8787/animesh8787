@@ -21,10 +21,10 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="196.42907123409216" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="196.42907123409216" y="0" width="153.97921693821274" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="350.40828817230494" y="0" width="98.42837185431327" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="448.8366600266182" y="0" width="11.163339973381813" height="8" fill="#f34b7d"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="196.38766136699573" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="196.38766136699573" y="0" width="153.94675606636238" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="350.3344174333581" y="0" width="98.4076218412353" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="448.7420392745934" y="0" width="11.257960725406589" height="8" fill="#f34b7d"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -37,7 +37,7 @@
                             </div>
                             <small>
                                 <div>2.45 MB</div>
-                                <div>42.7%</div>
+                                <div>42.69%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -49,7 +49,7 @@
                             </div>
                             <small>
                                 <div>1.23 MB</div>
-                                <div>21.4%</div>
+                                <div>21.39%</div>
                             </small>
                         </div>
                     </section>
@@ -74,8 +74,8 @@
                                 C++
                             </div>
                             <small>
-                                <div>139 kB</div>
-                                <div>2.43%</div>
+                                <div>140 kB</div>
+                                <div>2.45%</div>
                             </small>
                         </div>
                     </section>
